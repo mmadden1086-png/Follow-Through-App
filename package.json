@@ -1,0 +1,24 @@
+{
+  "name": "follow-through-tests",
+  "version": "1.0.0",
+  "description": "Playwright regression + feature test suite for Follow-Through App",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:auth": "playwright test tests/auth.spec.ts",
+    "test:focus": "playwright test tests/focus.spec.ts",
+    "test:tasks": "playwright test tests/tasks.spec.ts",
+    "test:dates": "playwright test tests/dates.spec.ts",
+    "test:activity": "playwright test tests/activity.spec.ts",
+    "test:menu": "playwright test tests/menu.spec.ts",
+    "test:repeat": "playwright test tests/repeat.spec.ts",
+    "test:rewards": "playwright test tests/rewards.spec.ts",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "dotenv": "^16.4.5"
+  }
+}
